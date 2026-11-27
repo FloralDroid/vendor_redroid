@@ -1,6 +1,5 @@
 PRODUCT_PACKAGES += \
 	binder_alloc \
-	gralloc.gbm \
 	ipconfigstore \
 
 

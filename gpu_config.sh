@@ -91,7 +91,6 @@ gpu_setup_host() {
 
     setprop gralloc.gbm.backend drm
     setprop ro.hardware.egl mesa
-    setprop ro.hardware.gralloc gbm
 }
 
 gpu_setup_guest() {
@@ -111,7 +110,6 @@ gpu_setup_guest() {
 
     setprop gralloc.gbm.backend software
     setprop ro.hardware.egl $egl
-    setprop ro.hardware.gralloc gbm
     setprop ro.hardware.vulkan pastel
 }
 
